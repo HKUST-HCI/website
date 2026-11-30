@@ -176,12 +176,13 @@ data.newsCount = (data.news || []).reduce((sum, g) => sum + (g.count || 0), 0);
 
 // }}}
 
+const assetV = Date.now().toString(36);
 const siteOrigin = 'https://hci.cse.ust.hk';
 const siteName = 'HKUST HCI Initiative';
 const homeUrl = `${siteOrigin}/`;
 const pageDetails = {
     index: ['Human-Computer Interaction Initiative at HKUST', 'The HKUST HCI Initiative brings together researchers in human-computer interaction at the Hong Kong University of Science and Technology. Explore our research, people, and publications.'],
-    people: [`People | ${siteName}`, 'Meet the faculty, postdoctoral fellows, students, and alumni of the HKUST Human-Computer Interaction Initiative.'],
+    people: [`Members | ${siteName}`, 'Meet the faculty, postdoctoral fellows, students, and alumni of the HKUST Human-Computer Interaction Initiative.'],
     publications: [`Publications | ${siteName}`, 'Browse publications from the HKUST HCI Initiative by year, with links to papers and BibTeX citations.'],
     life: [`Life | ${siteName}`, 'See photographs from conferences, lab visits, and community activities at the HKUST HCI Initiative.'],
     contact: [`Join Us | ${siteName}`, 'Explore research opportunities with faculty in the HKUST Human-Computer Interaction Initiative.'],
@@ -198,7 +199,7 @@ pages.forEach(page => {
         ? { title: details[0], description: details[1], canonical: name === 'index' ? homeUrl : `${siteOrigin}/${name}.html` }
         : { title: name === 'supporters' ? `Supporters | ${siteName}` : siteName, noindex: name !== 'advanced', canonical: name === 'advanced' ? homeUrl : '' };
     if (details) canonicalUrls.push(pageMeta.canonical);
-    const html = mustache.render(template, { ...data, pageMeta }, partials);
+    const html = mustache.render(template, { ...data, pageMeta, assetV }, partials);
     fs.writeFileSync(`./build/${name}.html`, html);
 });
 

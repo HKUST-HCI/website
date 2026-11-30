@@ -3,7 +3,7 @@
 
 <head>
     {{> head}}
-    <link rel="stylesheet" type="text/css" href="theme.css?v=20261130-masthead8">
+    <link rel="stylesheet" type="text/css" href="theme.css?v={{assetV}}">
 </head>
 
 <body class="people-page site-shell">
@@ -11,7 +11,7 @@
 <div id="site-scroll" class="site-scroll" role="region" aria-label="Page content" tabindex="0">
     <div class="site-container">
         <main class="people-canvas">
-            <h1 class="sr-only">People</h1>
+            <h1 class="sr-only">Members</h1>
 
             {{#peopleSections}}
             <section id="{{id}}" class="people-group{{#isAlumni}} people-group--alumni{{/isAlumni}}" aria-labelledby="heading-{{id}}">
@@ -25,7 +25,7 @@
                         {{^url}}<div class="person-card-link">{{/url}}
                             <div class="person-photo">
                                 {{#maintainerBadge}}<span class="maintainer-badge" role="img" aria-label="{{label}}" data-tip="{{label}}"><svg class="maintainer-badge-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 2.4a3.1 3.1 0 0 0-4.2 4L2.6 9.9a1.6 1.6 0 0 0 0 2.3l1.2 1.2a1.6 1.6 0 0 0 2.3 0l3.5-3.5a3.1 3.1 0 0 0 4-4.2l-1.9 1.9-1.9-1.9 1.9-1.9z"/></svg></span>{{/maintainerBadge}}
-                                <img src="{{image}}" alt="Photo of {{{name}}}"{{#lazyImg}} loading="lazy"{{/lazyImg}}>
+                                <img src="{{image}}" alt="Photo of {{{name}}}"{{#lazyImg}} loading="lazy"{{/lazyImg}}>{{#hoverImage}}<img class="person-photo-alt" src="{{hoverImage}}" alt="" aria-hidden="true"{{#lazyImg}} loading="lazy"{{/lazyImg}}>{{/hoverImage}}
                             </div>
                             <div class="person-meta">
                                 <p class="person-name"><span class="person-name-text">{{name}}</span></p>

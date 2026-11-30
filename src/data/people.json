@@ -284,6 +284,13 @@
 		"type": "Past Members",
 		"members": [
 			{
+				"name": "Yuandan",
+				"position": "Honorary Member",
+				"class": "intern",
+				"image": "img/people/yuandan1.jpg",
+				"hoverImage": "img/people/yuandan2.jpg"
+			},
+			{
 				"name": "Yue Deng",
 				"position": "PhD",
 				"class": "phd",
