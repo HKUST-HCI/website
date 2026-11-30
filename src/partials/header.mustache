@@ -1,27 +1,23 @@
-<header class="bg-zinc-700 text-white lg:pb-4 mb-8">
-    <div class="container mx-auto px-4 flex justify-between items-center gap-x-8 flex-wrap">
-        <div class="flex-none basis-auto md:basis-full lg:basis-auto text-center">
-            <a class="inline-block" href="index.html">
-                <img src="img/logo.svg" class="w-40 md:w-60 xl:w-72" alt="Human-Computer Interaction Initiative @ HKUST">
-            </a>
-            <h1 class="sr-only md:not-sr-only text-sm xl:text-base">Human-Computer Interaction Initiative @ HKUST</h1>
-        </div>
-        <div class="md:hidden relative">
-            <button id="mobile-nav-button" class="px-2 h-16 text-xl relative" type="button" aria-haspopup="menu" aria-controls="mobile-nav">
-                <i class="fa fa-bars"></i>
-            </button>
-        </div>
-        <nav id="site-nav" class="my-2 flex-auto self-end w-full md:w-auto overflow-x-auto lg:overflow-x-visible hidden md:block">
-            <ul class="flex flex-row font-bold text-lg uppercase text-center font-title" role="menu">
+<header class="site-masthead">
+    <div class="site-masthead-inner">
+        <a class="site-brand" href="index.html" aria-label="Human-Computer Interaction Initiative, The Hong Kong University of Science and Technology - Home">
+            <span class="site-brand-logo">
+                <img src="img/logo.svg" class="logo-on-dark" alt=""><img src="img/logo-dark.svg" class="logo-on-light" alt="" aria-hidden="true">
+            </span>
+            <span class="site-brand-name" aria-hidden="true"><span class="site-brand-unit">Human-Computer Interaction Initiative</span> <span class="site-brand-school">The Hong Kong University of Science and Technology</span></span>
+        </a>
+        <nav id="site-nav" class="site-nav hidden" aria-label="Primary">
+            <ul class="site-nav-list">
                 {{#nav}}
-                <li class="first:ml-auto last:mr-auto lg:last:mr-0">
-                    <a href="{{url}}" class="block px-4 py-3 cursor-pointer hover:text-zinc-800 hover:bg-zinc-200 transition" role="menuitem">{{name}}</a>
-                </li>
+                <li><a href="{{url}}" class="site-nav-link"><span class="site-nav-label" data-label="{{name}}">{{name}}</span></a></li>
                 {{/nav}}
-                <!-- <li>
-                    <a href="supporters.html" class="block px-4 py-3 cursor-pointer hover:text-zinc-800 hover:bg-zinc-200 transition">Supporters</a>
-                </li> -->
             </ul>
         </nav>
+        <div class="site-masthead-tools">
+            <button id="theme-toggle" class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Dark mode"></button>
+            <button id="mobile-nav-button" class="site-menu-button" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path class="site-menu-line site-menu-line--top" d="M4 8h16"/><path class="site-menu-line site-menu-line--bottom" d="M4 16h16"/></svg>
+            </button>
+        </div>
     </div>
 </header>
