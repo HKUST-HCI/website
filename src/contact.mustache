@@ -1,9 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>{{> head}}<link rel="stylesheet" type="text/css" href="theme.css"></head>
-<body>
+<head>
+    {{> head}}
+    <link rel="stylesheet" type="text/css" href="theme.css?v={{assetV}}">
+    <link rel="stylesheet" href="contact.css?v={{assetV}}">
+</head>
+<body class="contact-body site-shell">
 {{> header}}
-<div class="container mx-auto px-4">
+<div id="site-scroll" class="site-scroll" role="region" aria-label="Page content" tabindex="0">
+<div class="site-container">
   <main class="contact-page contact-editorial">
     <section class="join-section" aria-labelledby="join-title">
       <h2 id="join-title">Join us</h2>
@@ -41,5 +46,6 @@
   </main>
 </div>
 {{> footer}}
+</div>
 </body>
 </html>
