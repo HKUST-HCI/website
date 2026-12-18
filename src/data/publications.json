@@ -3,6 +3,42 @@
         "year": 2026,
         "papers": [
             {
+                "title": "CoNarrate: Computationally Modeling Information Prematureness and Scaffolding the Co-Construction of Patient Narratives in Asynchronous Telehealth",
+                "authorLine": "D Liu, Y Wang, HC Iu, L Zhang, C Shi, Y Lu, X Ma",
+                "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology, pp. 1-18",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1145/3830398.3830658",
+                    "doi": "https://doi.org/10.1145/3830398.3830658",
+                    "source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=TN0zm80AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TN0zm80AAAAJ:Ade32sEp0pkC"
+                },
+                "category": "Conference"
+            },
+            {
+                "title": "TactiPlay: Multi-Granularity Tactical Parsing and Video-Anchored Match Review for Amateur Badminton Players",
+                "authorLine": "Q Chen, Y Liu, X Xiong, J Li, H Tang, X Zhang, Q Guo, X Ma",
+                "venue": "Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology, pp. 1-13",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1145/3830398.3830643",
+                    "doi": "https://doi.org/10.1145/3830398.3830643",
+                    "source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=TN0zm80AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TN0zm80AAAAJ:WC9gN4BGCRcC"
+                },
+                "category": "Conference"
+            },
+            {
+                "title": "\"See It, Feel It, Believe It\": Collective Meaning-Making in the Real Person Shipping Community on Social Media",
+                "authorLine": "Z Pan, J Long, C Liu, R Gao, X Ma",
+                "venue": "Proceedings of the 2026 Companion of the Computer-Supported Cooperative Work and Social Computing, pp. 88-95",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1145/3785651.3831495",
+                    "doi": "https://doi.org/10.1145/3785651.3831495",
+                    "source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=TN0zm80AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TN0zm80AAAAJ:SjuI4pbJlxcC"
+                },
+                "category": "Conference"
+            },
+            {
                 "category": "Conference",
                 "title": "CoNewsReader: Supporting Comprehensive Understanding and Raising Critical Thoughts on Social Media News Through Comments",
                 "authorLine": "K Yuan, G Chen, S Liang, H Lin, Q Guo, D Liu, X Ma, Z Peng",
@@ -456,6 +492,138 @@
                     "url": "https://doi.org/10.1145/3772318.3791348",
                     "doi": "https://doi.org/10.1145/3772318.3791348",
                     "source": "http://www.huamin.org/"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "Guidance for Visual Analytics: Toward a Contract for Human–AI Collaboration",
+                "authorLine": "Arpit Ajay Narechania, Sumanta N. Pattanaik",
+                "venue": "IEEE Computer Graphics and Applications, vol. 46, no. 6, pp. 157-164",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1109/mcg.2026.3728744",
+                    "doi": "https://doi.org/10.1109/mcg.2026.3728744",
+                    "source": "https://datavisards.com/publications/"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "VizDefender: Unmasking Visualization Tampering through Proactive Localization and Intent Inference",
+                "authorLine": "Sicheng Song, Yanjie Zhang, Zixin Chen, Huamin Qu, Changbo Wang, Chenhui Li",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 32, no. 6, pp. 4720-4730",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1109/tvcg.2026.3694448",
+                    "doi": "https://doi.org/10.1109/tvcg.2026.3694448",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "Cross-Platform Short-Video Diplomacy: Topic and Sentiment Analysis of China–US Relations on Douyin and TikTok",
+                "authorLine": "Zheng Wei, Mingchen Li, Junxiang Liao, Zeyu Yang, Xiaoyu Yang, Yixuan Xie, Pan Hui, Huamin Qu",
+                "venue": "Proceedings of the International AAAI Conference on Web and Social Media, vol. 20, no. 1, pp. 2451-2465",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1609/icwsm.v20i1.42760",
+                    "doi": "https://doi.org/10.1609/icwsm.v20i1.42760",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "Unpacking Discourses on Childbirth and Parenthood in Popular Social Media Platforms Across China, Japan, and South Korea",
+                "authorLine": "Zheng Wei, Yunqi Li, Yucheng He, Yuelu Li, Xian Xu, Huamin Qu, Pan Hui, Muzhi Zhou",
+                "venue": "Proceedings of the International AAAI Conference on Web and Social Media, vol. 20, no. 1, pp. 2466-2483",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1609/icwsm.v20i1.42761",
+                    "doi": "https://doi.org/10.1609/icwsm.v20i1.42761",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "CAMV: A Framework for Context-Aware Multi-View Visualization of Data Analysis Results",
+                "authorLine": "Yanna Lin, Liwenhan Xie, Leixian Shen, Zhuochen Jin, Sicheng Song, Zikun Deng, Huamin Qu, Ke Xu",
+                "venue": "Data Science and Engineering, vol. 11, no. 4, pp. 896-912",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1007/s41019-026-00353-x",
+                    "doi": "https://doi.org/10.1007/s41019-026-00353-x",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "LandSAR: Visceralizing Landslide Data for Enhanced Situational Awareness in Immersive Analytics",
+                "authorLine": "Wong Kam-Kwai, Yi-Lin Ye, Wai Tong, Haobo Li, Kentaro Takahira, Aastha Bhatta, Sunil Poudyal, Charles Wang Wai Ng, Huamin Qu, Leni Yang",
+                "venue": "2026 IEEE 19th Pacific Visualization Conference (PacificVis), pp. 215-226",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1109/pacificvis68791.2026.00030",
+                    "doi": "https://doi.org/10.1109/pacificvis68791.2026.00030",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "StoryLensEdu: Personalized Learning Report Generation through Narrative-Driven Multi-Agent Systems",
+                "authorLine": "Leixian Shen, Yan Luo, Rui Sheng, Yujia He, Haotian Li, Leni Yang, Huamin Qu",
+                "venue": "2026 IEEE 19th Pacific Visualization Conference (PacificVis), pp. 302-312",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1109/pacificvis68791.2026.00039",
+                    "doi": "https://doi.org/10.1109/pacificvis68791.2026.00039",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "Towards Understanding Time-Varying Spatial 3D Data Analysis with Animation and Small Multiples in Virtual Reality and Desktop",
+                "authorLine": "Lin-Ping Yuan, Le Lin, Yuquan Lin, Jun Han, Zikun Deng, Weicong Cheng, Huamin Qu",
+                "venue": "2026 IEEE Conference on Virtual Reality and 3D User Interfaces (VR), pp. 12-21",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1109/vr67842.2026.00025",
+                    "doi": "https://doi.org/10.1109/vr67842.2026.00025",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "CellScout: Visual Analytics for Mining Biomarkers in Cell State Discovery",
+                "authorLine": "Rui Sheng, Zelin Zang, Jiachen Wang, Yan Luo, Zixin Chen, Yan Zhou, Shaolun Ruan, Huamin Qu",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 32, no. 2, pp. 1497-1512",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2025.3636102",
+                    "doi": "https://doi.org/10.1109/TVCG.2025.3636102",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "EMINDS: Understanding User Behavior Progression for Mental Health Exploration on Social Media",
+                "authorLine": "Rui Sheng, Yifang Wang, Xingbo Wang, Shun Dai, Qingyu Guo, Tai-Quan Peng, Huamin Qu, Dongyu Liu",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 32, no. 2, pp. 2284-2299",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2025.3630646",
+                    "doi": "https://doi.org/10.1109/TVCG.2025.3630646",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "TrialCompass: Visual Analytics for Enhancing the Eligibility Criteria Design of Clinical Trials",
+                "authorLine": "Rui Sheng, Xingbo Wang, Jiachen Wang, Xiaofu Jin, Zhonghua Sheng, Zhenxing Xu, Suraj Rajendran, Huamin Qu, Fei Wang",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 32, no. 1, pp. 1230-1240",
+                "year": 2026,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2025.3634803",
+                    "doi": "https://doi.org/10.1109/TVCG.2025.3634803",
+                    "source": "https://vis.cse.ust.hk/publications.html"
                 }
             }
         ]
@@ -929,6 +1097,150 @@
                     "doi": "https://doi.org/10.1109/tvcg.2025.3576597",
                     "source": "http://www.huamin.org/"
                 }
+            },
+            {
+                "category": "Conference",
+                "title": "Airy: Reading Robot Intent through Height and Sky",
+                "authorLine": "Baoyang Chen, Xian Xu, Huamin Qu",
+                "venue": "Proceedings of the SIGGRAPH Asia 2025 Art Papers, pp. 1-7",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1145/3757369.3767602",
+                    "doi": "https://doi.org/10.1145/3757369.3767602",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "Reflection on Data Storytelling Tools in the Generative AI Era from the Human-AI Collaboration Perspective",
+                "authorLine": "Haotian Li, Yun Wang, Huamin Qu",
+                "venue": "2025 IEEE Visualization and Visual Analytics (VIS), pp. 21-25",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1109/vis60296.2025.00009",
+                    "doi": "https://doi.org/10.1109/vis60296.2025.00009",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "Exploring Gaze Dynamics in VR Film Education: Gender, Avatar, and the Shift Between Male and Female Perspectives",
+                "authorLine": "Zheng Wei, Jia Sun, Junxiang Liao, Lik-Hang Lee, Pan Hui, Huamin Qu, Wai Tong, Xian Xu",
+                "venue": "2025 IEEE International Symposium on Mixed and Augmented Reality (ISMAR), pp. 142-152",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1109/ismar67309.2025.00027",
+                    "doi": "https://doi.org/10.1109/ismar67309.2025.00027",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "JailbreakHunter: A Visual Analytics Approach for Jailbreak Prompts Discovery From Large-Scale Human-LLM Conversational Datasets",
+                "authorLine": "Zhihua Jin, Shiyi Liu, Haotian Li, Xun Zhao, Huamin Qu",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 31, no. 10, pp. 7923-7937",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2025.3557568",
+                    "doi": "https://doi.org/10.1109/TVCG.2025.3557568",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "Prismatic: Interactive multi-view cluster analysis of concept stocks",
+                "authorLine": "Wong Kam-Kwai, Yan Luo, Xuanwu Yue, Wei Chen, Huamin Qu",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 31, no. 10, pp. 8320-8333",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2025.3567084",
+                    "doi": "https://doi.org/10.1109/TVCG.2025.3567084",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "Save It for the “hot” Day: An LLM-Empowered Visual Analytics System for Heat Risk Management",
+                "authorLine": "Haobo Li, Wong Kam-Kwai, Yan Luo, Juntong Chen, Chengzhong Liu, Yaxuan Zhang, Alexis Kai Hon Lau, Huamin Qu, Dongyu Liu",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 31, no. 10, pp. 8928-8943",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2025.3586689",
+                    "doi": "https://doi.org/10.1109/TVCG.2025.3586689",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "Utilizing Provenance as an Attribute for Visual Data Analysis: A Design Probe with ProvenanceLens",
+                "authorLine": "Arpit Narechania , Shunan Guo, Eunyee Koh, Alex Endert, Jane Hoffswell",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 31, no. 10, pp. 8452-8465",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2025.3571708",
+                    "doi": "https://doi.org/10.1109/TVCG.2025.3571708",
+                    "source": "https://datavisards.com/publications/"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "InclusiViz: Visual Analytics of Human Mobility Data for Understanding and Mitigating Urban Segregation",
+                "authorLine": "Yue Yu, Yifang Wang, Yongjun Zhang, Huamin Qu, Dongyu Liu",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 31, no. 6, pp. 3836-3849",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2025.3567117",
+                    "doi": "https://doi.org/10.1109/TVCG.2025.3567117",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "DysVis: A User-Centred Data Visualization System for Dyslexia Pre-screening",
+                "authorLine": "Ka Yan Fung, Lik-Hang Lee, Lin-Ping Yuan, Kwong Chiu Fung, Sin Kuen Fung, Lui Tze Leung, Huamin Qu, Shenghui Song",
+                "venue": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems, pp. 1-18",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1145/3706598.3713194",
+                    "doi": "https://doi.org/10.1145/3706598.3713194",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "\"I Can't Even Recall What I Bought\": How Design Influences Impulsive Buying in Douyin Live Sales",
+                "authorLine": "Zheng Wei, Lik-Hang Lee, Wai Tong, Xian Xu, Chaozhe Zhang, Huamin Qu, Pan Hui",
+                "venue": "International Journal of Human–Computer Interaction, vol. 41, no. 22, pp. 14401-14418",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1080/10447318.2025.2483856",
+                    "doi": "https://doi.org/10.1080/10447318.2025.2483856",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "Transforming Cinematography Lighting Education in the Metaverse",
+                "authorLine": "Xian Xu, Wai Tong, Zheng Wei, Meng Xia, Lik-Hang Lee, Huamin Qu",
+                "venue": "Visual Informatics, vol. 9, no. 1, pp. 1-17",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1016/j.visinf.2024.11.003",
+                    "doi": "https://doi.org/10.1016/j.visinf.2024.11.003",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Journal",
+                "title": "StuGPTViz: A Visual Analytics Approach to Understand Student-ChatGPT Interactions",
+                "authorLine": "Zixin Chen, Jiachen Wang, Meng Xia, Kento Shigyo, Dingdong Liu, Rong Zhang, Huamin Qu",
+                "venue": "IEEE Transactions on Visualization and Computer Graphics, vol. 31, no. 1, pp. 908-918",
+                "year": 2025,
+                "links": {
+                    "url": "https://doi.org/10.1109/TVCG.2024.3456363",
+                    "doi": "https://doi.org/10.1109/TVCG.2024.3456363",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
             }
         ]
     },
@@ -1191,6 +1503,66 @@
                     "url": "https://doi.org/10.1145/3613904.3642726",
                     "doi": "https://doi.org/10.1145/3613904.3642726",
                     "source": "http://www.huamin.org/"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "Create-to-learn Paradigm: A Proxy Visual Storytelling Tool (PVST) for Stimulating Children’s Story Sense and Structure",
+                "authorLine": "Ka Yan Fung, Lik-Hang Lee, Huamin Qu, Yuelu Li, Shenghui Song, David Yip",
+                "venue": "Proceedings of the 17th International Symposium on Visual Information Communication and Interaction, pp. 1-8",
+                "year": 2024,
+                "links": {
+                    "url": "https://doi.org/10.1145/3678698.3678699",
+                    "doi": "https://doi.org/10.1145/3678698.3678699",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "Hearing the Moment with MetaEcho! From Physical to Virtual in Synchronized Sound Recording",
+                "authorLine": "Zheng Wei, Yuzheng Chen, Wai Tong, Xuan Zong, Huamin Qu, Xian Xu, Lik-Hang Lee",
+                "venue": "Proceedings of the 32nd ACM International Conference on Multimedia, pp. 6520-6529",
+                "year": 2024,
+                "links": {
+                    "url": "https://doi.org/10.1145/3664647.3681004",
+                    "doi": "https://doi.org/10.1145/3664647.3681004",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "VR-Mediated Cognitive Defusion: A Comparative Study for Managing Negative Thoughts",
+                "authorLine": "Kento Shigyo, Yifan Cao, Kentaro Takahira, Mingming Fan, Huamin Qu",
+                "venue": "Proceedings of the 32nd ACM International Conference on Multimedia, pp. 117-126",
+                "year": 2024,
+                "links": {
+                    "url": "https://doi.org/10.1145/3664647.3681504",
+                    "doi": "https://doi.org/10.1145/3664647.3681504",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "Inferring Visualization Intent from Conversation",
+                "authorLine": "Haotian Li*, Nithin Chalapathi*, Huamin Qu, Alvin Cheung, Aditya G Parameswaran",
+                "venue": "Proceedings of the 33rd ACM International Conference on Information and Knowledge Management, pp. 1184-1194",
+                "year": 2024,
+                "links": {
+                    "url": "https://doi.org/10.1145/3627673.3679589",
+                    "doi": "https://doi.org/10.1145/3627673.3679589",
+                    "source": "https://vis.cse.ust.hk/publications.html"
+                }
+            },
+            {
+                "category": "Conference",
+                "title": "PyGWalker: On-the-fly Assistant for Exploratory Visual Data Analysis",
+                "authorLine": "Yue Yu, Leixian Shen, Fei Long, Huamin Qu, Hao Chen",
+                "venue": "2024 IEEE Visualization and Visual Analytics (VIS), pp. 6-10",
+                "year": 2024,
+                "links": {
+                    "url": "https://doi.org/10.1109/VIS55277.2024.00009",
+                    "doi": "https://doi.org/10.1109/VIS55277.2024.00009",
+                    "source": "https://vis.cse.ust.hk/publications.html"
                 }
             }
         ]

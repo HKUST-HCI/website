@@ -538,5 +538,9 @@
         "sourceAsset": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Central_Saint_Martins_Logo.png",
         "attribution": "University of the Arts London, CC BY-SA 4.0; unmodified.",
         "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "icwsm-2026": {
+        "label": "ICWSM 2026",
+        "src": "img/venues/icwsm-2026.svg"
     }
 }

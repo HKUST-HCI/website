@@ -12,8 +12,10 @@
         <main class="publication-index" aria-label="Publications">
             <h1 class="sr-only">Publications</h1>
             {{#publications}}
-            <section class="publication-year" aria-labelledby="year-{{year}}">
-                <h2 class="publication-year-title" id="year-{{year}}">{{year}}</h2>
+            <details class="pub-archive"{{#open}} open{{/open}}>
+                <summary id="year-{{year}}">
+                    <h2 class="publication-year-title">{{year}}<svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4l6 6-6 6"/></svg></h2>
+                </summary>
                 <div class="publication-rows">
                     {{#papers}}
                     <article class="publication-row{{^media}} publication-row--text{{/media}}" id="{{id}}">
@@ -36,7 +38,7 @@
                     </article>
                     {{/papers}}
                 </div>
-            </section>
+            </details>
             {{/publications}}
         </main>
     </div>

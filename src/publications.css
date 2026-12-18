@@ -1,5 +1,13 @@
 .publications-page .publication-index { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
-.publication-year { margin-bottom: 4rem; }
+.pub-archive { margin-bottom: .75rem; }
+.pub-archive[open] { margin-bottom: 3rem; }
+.pub-archive > summary { list-style: none; cursor: pointer; width: fit-content; }
+.pub-archive > summary::-webkit-details-marker { display: none; }
+.pub-archive > summary > .disclosure-icon { display: none; }
+.pub-archive > summary .publication-year-title { display: flex; align-items: center; gap: .65rem; min-height: 44px; margin: 0 !important; }
+.pub-archive[open] > summary svg { transform: rotate(90deg); }
+.pub-archive > summary:hover svg { color: var(--accent); }
+.pub-archive > .publication-rows { margin-top: 1.5rem; }
 .publication-year-title { margin: 0 0 2rem !important; color: var(--editorial-ink); font-size: 1.5rem !important; font-weight: 600 !important; letter-spacing: -.02em !important; line-height: 1.2; }
 .publications-page main .publication-year-title {
   color: var(--editorial-ink) !important;
