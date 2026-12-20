@@ -541,6 +541,69 @@
     },
     "icwsm-2026": {
         "label": "ICWSM 2026",
-        "src": "img/venues/icwsm-2026.svg"
+        "src": "img/venues/icwsm-2026.webp",
+        "sourcePage": "https://www.icwsm.org/2026/",
+        "sourceAsset": "https://www.icwsm.org/2026/images/icwsm-2026-logo.jpg"
+    },
+    "vr-2026": {
+        "label": "IEEE VR 2026",
+        "src": "img/venues/vr-2026.webp",
+        "sourcePage": "https://ieeevr.org/2026/resources/logos",
+        "sourceAsset": "https://ieeevr.org/2026/assets/images/2026IEEEVR_W.png"
+    },
+    "ismar-2025": {
+        "label": "IEEE ISMAR 2025",
+        "src": "img/venues/ismar-2025.webp",
+        "sourcePage": "https://www.ieeeismar.net/2025/",
+        "sourceAsset": "https://www.ieeeismar.net/assets/2025/img/IsmarLogo.png"
+    },
+    "siggraph-asia-2025": {
+        "label": "SIGGRAPH Asia 2025",
+        "src": "img/venues/siggraph-asia-2025.svg",
+        "sourcePage": "https://asia.siggraph.org/2025/",
+        "sourceAsset": "https://asia.siggraph.org/2025/wp-content/uploads/2024/11/header-logo.svg"
+    },
+    "vis-2024": {
+        "label": "IEEE VIS 2024",
+        "src": "img/venues/vis-2024.webp",
+        "sourcePage": "https://ieeevis.org/year/2024/welcome",
+        "sourceAsset": "https://ieeevis.org/year/2024/assets/vi2024_logo-v2-trim.png"
+    },
+    "vinci-2024": {
+        "label": "VINCI 2024",
+        "src": "img/venues/vinci-2024.webp",
+        "sourcePage": "https://iaa.nycu.edu.tw/?p=7565",
+        "sourceAsset": "https://iaa.nycu.edu.tw/wp-content/uploads/01-VINCIintro.png"
+    },
+    "acmmm-2024": {
+        "label": "ACM Multimedia 2024",
+        "src": "img/venues/acmmm-2024.webp",
+        "sourcePage": "https://web.archive.org/web/20241101184439id_/http://2024.acmmm.org/",
+        "sourceAsset": "https://web.archive.org/web/20240524191318id_/https://2024.acmmm.org/img/mm_logo_nobg.9dc2d630.png"
+    },
+    "cikm-2024": {
+        "label": "CIKM 2024",
+        "src": "img/venues/cikm-2024.webp",
+        "sourcePage": "https://web.archive.org/web/20241108001720id_/https://cikm2024.org/",
+        "sourceAsset": "https://web.archive.org/web/20240726212609id_/https://cikm2024.org/wp-content/uploads/2024/02/boise.png"
+    },
+    "cga": {
+        "label": "IEEE Computer Graphics and Applications",
+        "src": "img/venues/cga.webp",
+        "tone": "dark",
+        "sourcePage": "https://www.computer.org/csdl/magazine/cg",
+        "sourceAsset": "https://csdl-images.ieeecomputer.org/website/periodical-logos/cg.png"
+    },
+    "dse": {
+        "label": "Data Science and Engineering",
+        "src": "img/venues/dse.webp",
+        "sourcePage": "https://www.ccf.org.cn/Media_list/gzwyh/2022-03-18/759101.shtml",
+        "sourceAsset": "https://www.ccf.org.cn/upload/resources/image/2022/03/18/186923.jpeg"
+    },
+    "visual-informatics": {
+        "label": "Visual Informatics",
+        "src": "img/venues/visual-informatics.webp",
+        "sourcePage": "https://www.sciencedirect.com/journal/visual-informatics",
+        "sourceAsset": "https://ars.els-cdn.com/content/image/X2468502X.jpg"
     }
 }

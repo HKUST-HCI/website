@@ -101,6 +101,15 @@ test('edition and journal images resolve for the previously missed records', () 
     }
 });
 
+test('ACM Multimedia artwork is specific to the conference and edition', () => {
+    const venue = 'Proceedings of the 32nd ACM International Conference on Multimedia, pp. 1-8';
+    assert.equal(publicationView({ venue }, 2024, marks).venueKey, 'acmmm-2024');
+    assert.equal(publicationView({ venue: 'ACM Multimedia 2009' }, 2009, marks).venueKey, 'acm');
+    for (const other of ['ACM International Conference on Multimedia Retrieval', 'ACM Multimedia Asia', 'ACM MM Asia']) {
+        assert.equal(publicationView({ venue: other }, 2024, marks).venueKey, 'acm');
+    }
+});
+
 test('unknown PACMHCI issues and missing annual marks do not inherit unrelated artwork', () => {
     const pacm = { title: 'An unrelated track', venue: 'Proceedings of the ACM on Human-Computer Interaction, vol. 8, no. EICS' };
     assert.equal(publicationView(pacm, 2024, marks).venueKey, 'acm');
